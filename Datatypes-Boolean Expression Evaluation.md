@@ -37,4 +37,5 @@ d: 9
 
 ```
 ## Result
+Thus the python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False` has been completed.
 
